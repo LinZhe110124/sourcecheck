@@ -1,0 +1,9 @@
+10.1234/example.1 | Exact title text
+10.1234/example.2 | A second fake paper with a comma
+10.1234/example.3 | fake study of offline citation checks
+10.9999/not.in.fixture | A paper that is not in the fixture
+10.1234/example.1 Exact title text
+not-a-doi | Some title
+10.1234/example.2 |
+
+https://dx.doi.org/10.5555/fake.2026.4 | Notes on strict string matching

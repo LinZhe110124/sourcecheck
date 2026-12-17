@@ -1,0 +1,28 @@
+# secrets: a real key lives only in a local .env, never in the repo
+.env
+.env.*
+!.env.example
+
+# Python bytecode (tests run with python3 -B, but ignore it anyway)
+__pycache__/
+*.pyc
+
+# Claude Code local overrides could hold secrets
+.claude/settings.local.json
+.claude/*.local.*
+
+# editor / backup leftovers are not shipped
+*.bak-*
+
+# internal team files are not shipped (QA pass, 2026-12-17)
+/BRIEF.md
+/CLAUDE.md
+/CLAUDE.md.NEW
+/WORKFLOW.md
+/skill.md
+/.claude/
+/plans/
+/runs/
+/runs-v2/
+/submission/
+/references/no-shared-code.txt

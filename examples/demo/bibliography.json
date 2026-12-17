@@ -1,0 +1,6 @@
+[
+  {"doi": "10.1234/example.1", "title": "Exact title text"},
+  {"doi": "10.1234/example.2", "title": "A second fake paper, with a comma"},
+  {"doi": "10.1234/example.3", "title": "Fake study of offline citation checks"},
+  {"doi": "10.5555/fake.2026.4", "title": "Notes on strict string matching"}
+]

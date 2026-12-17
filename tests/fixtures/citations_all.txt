@@ -1,0 +1,4 @@
+10.1234/example.1 | Exact title text
+https://doi.org/10.1234/EXAMPLE.2 | A second fake paper, with a comma
+doi:10.1234/example.3 | Fake study of offline citation checks
+10.5555/FAKE.2026.4 | Notes on strict string matching
